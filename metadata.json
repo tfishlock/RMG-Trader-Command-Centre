@@ -1,0 +1,7 @@
+{
+  "name": "RMG Trader Command Center",
+  "description": "High-density FinTech trading board for agricultural commodities with real-time inventory claiming, buyer matching, and deal sheet management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
